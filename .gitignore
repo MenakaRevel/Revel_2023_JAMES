@@ -31,6 +31,7 @@ pdffigure/
 *read_interval
 *read_WSE
 *river_patch
+*bin2nc
 
 # PBS output files
 *.o*
