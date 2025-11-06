@@ -25,7 +25,8 @@ outdir="/work/a06/menaka/Revel_2023_JAMES/txt"
 
 #CaMA-Flood directory
 # CaMa_dir="/cluster/data6/menaka/CaMa-Flood_v396a_20200514"
-CaMa_dir="/cluster/data6/menaka/CaMa-Flood_v4"
+# CaMa_dir="/cluster/data6/menaka/CaMa-Flood_v4"
+CaMa_dir="/cluster/data8/menaka/CaMa_map"
 
 # Map
 mapname="conus_06min"
@@ -36,7 +37,7 @@ smon=1
 sday=1
 
 # eyear, emon, eday
-eyear=2020
+eyear=2016 #2020
 emon=12
 eday=31
 
@@ -61,9 +62,10 @@ ens_mem=50
 # simulatiion
 obstype="simulation"
 # obslist="/cluster/data6/menaka/HydroDA/dat/HydroWeb_alloc_amz_06min_QC0_simulation.txt"
-obslist="/cluster/data6/menaka/HydroDA/dat/CGLS_alloc_conus_06min_org.txt"
+# obslist="/cluster/data6/menaka/HydroDA/dat/CGLS_alloc_conus_06min_org.txt"
+obslist="/work/a06/menaka/Revel_2023_JAMES/dat/USGS_streamlevel_gagues.csv"
 
-for expname in "NOM_WSE_ERA5_CGLS_062"; #"NOM_WSE_ERA5_CGLS_041" "NOM_WSE_ERA5_CGLS_062"; #"NOM_WSE_ERA5_CGLS_072"; #"ANO_WSE_ERA5_CGLS_001" "ANO_WSE_ERA5_CGLS_002"; #"NOM_WSE_ERA5_CGLS_042" "NOM_WSE_ERA5_CGLS_044"; #"ANO_WSE_ERA5_CGLS_004"; #"DIR_WSE_ERA5_CGLS_007"; # "ANO_WSE_ERA5_CGLS_008"; #"NOM_WSE_ERA5_CGLS_008"; #"ANO_WSE_ERA5_CGLS_008"; #"DIR_WSE_ERA5_CGLS_002" "DIR_WSE_ERA5_CGLS_003" "DIR_WSE_ERA5_CGLS_004" "NOM_WSE_ERA5_CGLS_001" "NOM_WSE_ERA5_CGLS_002"; #"DIR_WSE_ERA5_CGLS_001"; #
+for expname in "ANO_WSE_ERA5_CGLS_081"; #"NOM_WSE_ERA5_CGLS_072"; #"NOM_WSE_ERA5_CGLS_062"; #"NOM_WSE_ERA5_CGLS_041" "NOM_WSE_ERA5_CGLS_062"; #"NOM_WSE_ERA5_CGLS_072"; #"ANO_WSE_ERA5_CGLS_001" "ANO_WSE_ERA5_CGLS_002"; #"NOM_WSE_ERA5_CGLS_042" "NOM_WSE_ERA5_CGLS_044"; #"ANO_WSE_ERA5_CGLS_004"; #"DIR_WSE_ERA5_CGLS_007"; # "ANO_WSE_ERA5_CGLS_008"; #"NOM_WSE_ERA5_CGLS_008"; #"ANO_WSE_ERA5_CGLS_008"; #"DIR_WSE_ERA5_CGLS_002" "DIR_WSE_ERA5_CGLS_003" "DIR_WSE_ERA5_CGLS_004" "NOM_WSE_ERA5_CGLS_001" "NOM_WSE_ERA5_CGLS_002"; #"DIR_WSE_ERA5_CGLS_001"; #
 do
     mkdir -p $outdir/$expname/wse
 

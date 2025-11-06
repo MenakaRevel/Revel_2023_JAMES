@@ -12,6 +12,7 @@ etc/
 pdfdoc/
 out/
 pdffigure/
+nc/
 
 # text files
 *.txt
@@ -32,6 +33,8 @@ pdffigure/
 *read_WSE
 *river_patch
 *bin2nc
+*read_discharge_csv
+*read_WSE_csv
 
 # PBS output files
 *.o*
